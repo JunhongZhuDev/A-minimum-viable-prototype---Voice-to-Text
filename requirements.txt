@@ -1,0 +1,3 @@
+# Whisper 模型依赖
+openai-whisper
+torch       # Whisper依赖
